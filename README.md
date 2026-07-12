@@ -28,7 +28,7 @@ The node has its own interface: a Generate button, an editable prompt field, a r
 
 ```bash
 cd ComfyUI/custom_nodes
-git clone <repo-url>
+git clone https://github.com/tispacegray/ComfyUI_GrokPrompter.git
 ```
 
 2. Restart ComfyUI. Dependencies (requests, numpy, pillow) are already present in any ComfyUI installation.
