@@ -28,7 +28,7 @@
 
 ```bash
 cd ComfyUI/custom_nodes
-git clone <repo-url>
+git clone https://github.com/tispacegray/ComfyUI_GrokPrompter.git
 ```
 
 2. Перезапустите ComfyUI. Зависимости (requests, numpy, pillow) уже есть в любой установке ComfyUI.
